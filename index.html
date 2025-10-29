@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>2.1-2.2. Архитектура эпохи Шейбанидов</title>
+  <link rel="shortcut icon" href="img/ico.png" type="images/png">
+  <style>
+    :root{
+      --bg:#0f1b2b;        /* фон страницы */
+      --card:#13243a;      /* фон карточек/контейнера */
+      --text:#eaf0f8;      /* основной текст */
+      --muted:#b7c3d6;     /* подписи/вторичный текст */
+      --gold:#d4af37;      /* акцент */
+      --shadow:0 8px 22px rgba(0,0,0,.35);
+    }
+    *{box-sizing:border-box}
+    body{
+      font-family:"Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      margin:0; padding:0;
+      background:url('./img/BG.png') no-repeat center/cover fixed;
+      background-color:var(--bg);
+      color:var(--text);
+    }
+    header{
+      background-color:var(--bg);
+      color:#fff;
+      padding:20px; text-align:center; margin-bottom:20px;
+      border-bottom:1px solid rgba(212,175,55,.35);
+    }
+    header img{ width:65px; margin-right:10px; vertical-align:middle; }
+    header h1{ display:inline-block; font-size:24px; margin:0; }
+
+    .container{
+      padding:20px; max-width:900px; margin:0 auto;
+      background:var(--card); border-radius:10px; box-shadow:var(--shadow);
+      animation:slideIn 1s ease-in-out;
+    }
+    p{ font-size:18px; color:var(--text); }
+    ul{ margin-left:20px; font-size:18px; color:var(--text); }
+    ul li{ margin-bottom:10px; }
+
+    h2{ color:#fff; margin-top:20px; font-size:25px; position:relative; }
+    h2::after{
+      content:""; display:block; height:3px; width:84px; margin-top:8px;
+      background:linear-gradient(90deg, transparent, var(--gold), transparent);
+      border-radius:999px;
+    }
+
+    .image-container{ text-align:center; margin:20px 0; }
+    .image-container img{
+      max-width:100%; height:auto; border-radius:10px;
+      transition:transform .3s ease, box-shadow .3s ease;
+      box-shadow:0 6px 16px rgba(0,0,0,.35);
+    }
+    .image-container img:hover{ transform:scale(1.04); box-shadow:0 14px 28px rgba(0,0,0,.45); }
+    .caption{ margin-top:10px; font-size:14px; color:var(--muted); }
+
+    .fade-in{ animation:fadeIn 2s ease-in-out; }
+    @keyframes fadeIn{ from{opacity:0} to{opacity:1} }
+    @keyframes slideIn{ from{ transform:translateY(50px); opacity:0 } to{ transform:translateY(0); opacity:1 } }
+
+    footer{
+      text-align:center; padding:10px; background-color:var(--bg); color:#fff; margin-top:20px;
+      border-top:1px solid rgba(212,175,55,.35);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="./img/LOGO.png" alt="Логотип" title="Логотип">
+    <h1>2.1-2.2. Архитектура эпохи Шейбанидов</h1>
+  </header>
+
+  <div class="container">
+
+    <section>
+      <h2>Немного из истории</h2>
+      <p>Шейбаниды правили в Центральной Азии около ста лет (1500–1601). На раннем этапе они продолжили архитектурные традиции эпохи Темуридов. В Бухаре велись масштабные работы по реконструкции города: укреплялись стены, на главных улицах появлялись величественные общественные здания. В работах участвовали мастера из Мавераннахра, Герата и Балха.</p>
+
+      <div class="image-container fade-in">
+        <img src="./img/K1.png" alt="Бухара XVI века — общий вид укреплений и общественных зданий" title="Бухара XVI века — реконструкция и рост">
+        <div class="caption">Бухара при Шейбанидах: обновление городской среды</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Медресе Кукельдаш (Ташкент)</h2>
+      <p>Построено в 1551–1575 годах на возвышенности Шахристан (район современного Чорсу) рядом с мечетью Ходжи Ахрор Вали. Традиционная композиция: просторный внутренний двор, окружённый кельями и открытыми галереями; дорожка двора соединяет учебные кельи с мечетью. Всего — 38 учебных комнат. Главный портал украшен сложной мозаикой (гирих) и резным кирпичом (сиркор парчин); углы фасада завершаются гульдастами.</p>
+
+      <div class="image-container fade-in">
+        <img src="./img/K2.png" alt="Медресе Кукельдаш" title="Медресе Кукельдаш, Ташкент">
+        <div class="caption">Одно из самых выразительных медресе Ташкента XVI века</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Медресе Мир Араб (Бухара)</h2>
+      <p>Возведено в 1530–1536 годах напротив минарета Калон. Отмечено двумя крупными куполами и четырёхэтажной композицией (114 помещений). Вход с запада, под высоким порталом. Основатель — шейх Мир Араб (Саййид Абдуллах Ямани), завершил строительство зять — шейх Закария. Фасады украшены тонкими кашинными мозаиками; в мавзолее — усыпальница Убайдулла-хана (надгробие в технике хотамкори), гробницы Мир Араба и родственников.</p>
+
+      <div class="image-container fade-in">
+        <img src="./img/K3.png" alt="Медресе Мир Араб" title="Ансамбль Пои-Калон: Мир Араб">
+        <div class="caption">Мир Араб — масштабный портал и характерные бирюзовые купола</div>
+      </div>
+
+      <p><em>Вопрос-наблюдение:</em> чем Мир Араб отличается от медресе эпохи Темуридов (план, декор, масштабы)?</p>
+    </section>
+
+    <section>
+      <h2>Токи Заргарон (Бухара)</h2>
+      <p>Купольный торговый узел на чорсу — перекрёстке двух главных улиц. В XVI веке при Абдулла-хане II получил современный облик. Малые купола образуют прямоугольную схему и перекрывают лавки и мастерские. Здесь работали ювелиры; торговали купцы из Индии, Персии, Руси, Китая и др. Рядом публично оглашались указы.</p>
+
+      <div class="image-container fade-in">
+        <img src="./img/K4.png" alt="Токи Заргарон" title="Токи Заргарон, торговый «узел» куполов">
+        <div class="caption">Прохладные купольные залы, ремесленные ряды, движение товаров</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Медресе Абдулла-хана (Бухара)</h2>
+      <p>Построено по приказу Абдулла-хана II. Двор окружён двухэтажными кельями; высокие арки ведут к помещениям и ханака. Главный портал ориентирован на юг; крылья и башни украшены глазурованными орнаментами. Парная композиция с медресе Модари-хан образует «куш» — редкий приём городской композиции XVI века. Ворота — выдающаяся резьба по дереву (гирих).</p>
+
+      <div class="image-container fade-in">
+        <img src="./img/K5.png" alt="Медресе Абдулла-хана" title="Медресе Абдулла-хана, Бухара">
+        <div class="caption">«Куш»-ансамбль с Модари-хан — визитная карточка городской сцены</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Хаммамы Бухары</h2>
+      <p>Бозори Корд (мужской), Кунджак (женский) и Саррофон (мужской) — многокамерные купольные бани с подпольным обогревом (гулох) и системой каналов горячего воздуха. Стены — ганчовая штукатурка, керамические вставки; в куполах — застеклённые световые проёмы. Путешественник Антони Дженкинсон (1558) отмечал исключительное мастерство их устройства.</p>
+
+      <div class="image-container fade-in">
+        <img src="./img/K6.png" alt="Бухарский хаммам" title="Купольные перекрытия и подпольный обогрев">
+        <div class="caption">Комфортный микроклимат через подпольные каналы и световые «глазки»</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Медресе Барак-хана (Ташкент)</h2>
+      <p>1531–1532 годы. Фундамент — каменный; стены — обожжённый кирпич, часть конструкций — каркасная. Во дворе — худжры, внутренний портал; восточный фасад — с полихромной глазурью и гирих-орнаментами. Голубой купол (~22 м) опирается на пойгумбаз (~4,5 м) с каллиграфическими фрагментами. Первоначальные два мавзолея включены в структуру комплекса.</p>
+
+      <div class="image-container fade-in">
+        <img src="./img/K7.png" alt="Медресе Барак-хана" title="Медресе Барак-хана, Ташкент">
+        <div class="caption">Сочетание мавзолеев, портала и купола — узнаваемый силуэт Ташкента XVI века</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Итоги архитектурного развития</h2>
+      <ul>
+        <li>🔸 Сохранение и переосмысление темуридских традиций в новой городской архитектуре.</li>
+        <li>🔸 Расцвет  архитектуры учебных и религиозных заведений (медресе, мечети, ханака).</li>
+        <li>🔸 Формирование развитой торговой инфраструктуры (токи, караван-сараи, бани).</li>
+        <li>🔸 Тонкий архитектурный стиль: мозаика, изразцы, резьба по дереву и кирпичу.</li>
+      </ul>
+    </section>
+
+  </div>
+
+  <footer>
+    &copy; 2025–2026 Блочный проект GPT/Leader — Архитектура эпохи Шейбанидов
+  </footer>
+</body>
+</html>
+
+
+
+
